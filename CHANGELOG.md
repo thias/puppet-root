@@ -1,3 +1,6 @@
+#### 2026-12-10 - 1.0.3
+* Add variant sensitive for the password hash.
+
 #### 2025-02-04 - 1.0.2
 * Remove legacy facts usage.
 

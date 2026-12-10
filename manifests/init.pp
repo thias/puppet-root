@@ -6,7 +6,7 @@
 #  include '::root'
 #
 class root (
-  $password                    = undef,
+  Optional[Variant[String, Sensitive[String]]] $password = undef,
   $comment                     = $::root::params::comment,
   $shell                       = $::root::params::shell,
   $ssh_authorized_keys         = {},
@@ -16,10 +16,15 @@ class root (
   $email_recipient             = undef,
 ) inherits ::root::params {
 
+  if $password =~ Sensitive {
+    $final_password = $password.unwrap
+  } else {
+    $final_password = $password
+  }
   # The user. No, we don't want to support 'absent' :-)
   user { 'root':
     ensure   => 'present',
-    password => $password,
+    password => $final_password,
     comment  => $comment,
     shell    => $shell,
     home     => '/root',
