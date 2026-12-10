@@ -1,21 +1,21 @@
 {
   "name": "thias-root",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "Matthias Saou",
   "license": "Apache-2.0",
   "summary": "Root user account configuration module",
-  "source": "git://github.com/thias/puppet-root",
+  "source": "https://github.com/thias/puppet-root",
   "project_page": "https://github.com/thias/puppet-root",
   "issues_url": "https://github.com/thias/puppet-root/issues",
   "tags": [ "root" ],
   "operatingsystem_support": [
     {
     "operatingsystem": "RedHat",
-    "operatingsystemrelease": [ "5", "6", "7", "8", "9" ]
+    "operatingsystemrelease": [ "5", "6", "7", "8", "9", "10" ]
     },
     {
     "operatingsystem": "CentOS",
-    "operatingsystemrelease": [ "5", "6", "7", "8", "9" ]
+    "operatingsystemrelease": [ "5", "6", "7", "8", "9", "10" ]
     },
     {
     "operatingsystem": "Debian",
